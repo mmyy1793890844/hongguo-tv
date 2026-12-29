@@ -242,7 +242,7 @@ adb install -r hongguo-tv-v1.4.1-custom.apk
 | 加密与协议 | Bouncy Castle（SM3）、原生签名实现（Argus / Ladon / Gorgon / Simon） |
 | 二维码 | ZXing Core |
 | 构建 | Gradle（Android Gradle Plugin、Kotlin Android） |
-| 测试 | JUnit 4；JVM 单元测试 340+ 条（:app:testDebugUnitTest） |
+| 测试 | JUnit 4；JVM 单元测试覆盖 app 与 core 模块（app 340 条、core 411 条基线） |
 
 工程核心模块：
 
@@ -254,7 +254,7 @@ adb install -r hongguo-tv-v1.4.1-custom.apk
 
 - 本项目遵循 **GNU General Public License v3.0 only（GPL-3.0-only）**，详见 [LICENSE](LICENSE)。
 - 第三方代码、协议移植来源与声明详见 [NOTICE.md](NOTICE.md)。
-- 上游项目：[N3urda/hongguoTV](https://github.com/N3urda/hongguoTV)
+- 本仓库为定制版的发布文档与自动更新分发页，源码基于上游 [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV) 定制；上游源码与构建说明见上游仓库。
 - 功能同步参考：[tsukiyo-zero/hongguoTV](https://github.com/tsukiyo-zero/hongguoTV)
 - 感谢所有向上游提交代码、协议修复与测试数据的开源贡献者。
 
