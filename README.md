@@ -26,13 +26,14 @@
 在保留上游完整播放与账号能力的基础上，本项目重点完善了以下体验：
 
 - **大屏交互**：影院珊瑚视觉体系、焦点光晕、圆角海报与更顺滑的焦点移动动画。
+- **品牌视觉**：桌面应用图标与软件内左侧栏品牌标识统一为「卡通红果播放键」（深墨黑影院圆底 + 珊瑚橙光环 + 3D 卡通红果 + 翠绿叶子 + 白色播放键）。
 - **剧集浏览**：多季剧集完整标题与「第 X 季 · 多季连播」徽章、多季连播、选集分组原位切换。
 - **播放器体验**：主控栏图标化、单层「播放工具箱」底部抽屉、清晰度 / 倍速 / 画面 / 旋转 / 定时 / 弹幕一站管理。
 - **本地片库**：读取 NAS 上的短剧目录，按剧集与分集离线播放。
 - **多端联动**：同一局域网内的手机可通过「手机控制台」搜索、遥控电视与管理账户片单。
 - **自动更新**：NAS 主源 → 国内加速 → GitHub Releases 三源更新，下载后校验哈希与签名再覆盖安装。
 
-> 当前最新版本：**v1.4.1-custom**（versionCode 77）。本仓库用于发布 APK、维护项目文档，并作为应用内自动更新源。
+> 当前最新版本：**v1.4.5-custom**（versionCode 81）。本仓库用于发布 APK、维护项目文档，并作为应用内自动更新源。本轮进展见 [今日工作总结（2026-12-30）](docs/今日工作总结_20261230.md)。
 
 ## 界面预览
 
@@ -127,14 +128,14 @@
 | 系统版本 | Android 6.0（API 23）及以上 |
 | 设备形态 | Android TV、智能电视、电视盒子 |
 | 应用包名 | `com.hongguotv.nativeapp` |
-| 最新版本 | v1.4.1-custom（versionCode 77） |
-| 安装包大小 | 约 3.7 MB（单个通用 APK） |
+| 最新版本 | v1.4.5-custom（versionCode 81） |
+| 安装包大小 | 约 3.9 MB（单个通用 APK） |
 
 ### 获取安装包
 
 前往 [**Releases**](https://github.com/mmyy1793890844/hongguo-tv/releases/latest) 下载最新 APK：
 
-- `hongguo-tv-v1.4.1-custom.apk`：定制版安装包
+- `hongguo-tv-v1.4.5-custom.apk`：定制版安装包
 - `update.json`：应用内更新元数据
 
 ### 安装方式
@@ -148,7 +149,7 @@
 **ADB 安装（可选）**
 
 ```bash
-adb install -r hongguo-tv-v1.4.1-custom.apk
+adb install -r hongguo-tv-v1.4.5-custom.apk
 ```
 
 ### 首次使用建议
@@ -164,21 +165,21 @@ adb install -r hongguo-tv-v1.4.1-custom.apk
 
 - 更新入口：`https://github.com/mmyy1793890844/hongguo-tv/releases/latest/download/update.json`
 - 更新包与 `update.json` 必须位于同一个 Release 下，且 `update.json` 为 **UTF-8（无 BOM）**。
-- 当前 v1.4.1-custom 的 `update.json` 示例：
+- 当前 v1.4.5-custom 的 `update.json` 示例：
 
 ```json
 {
   "schema": 1,
   "packageName": "com.hongguotv.nativeapp",
-  "versionCode": 77,
-  "versionName": "1.4.1-custom",
+  "versionCode": 81,
+  "versionName": "1.4.5-custom",
   "minSdk": 23,
-  "tag": "v1.4.1-custom",
+  "tag": "v1.4.5-custom",
   "notes": "更新说明文字",
   "apk": {
-    "name": "hongguo-tv-v1.4.1-custom.apk",
-    "size": 3719068,
-    "sha256": "54af3fa83c6aba3d0f491ae906176219d5d7fdfb52f194b08fc0bb6064e33cd8"
+    "name": "hongguo-tv-v1.4.5-custom.apk",
+    "size": 4099097,
+    "sha256": "1a93bed3b44dff5add3c85f9dae3acb22687c18d6aa202b5978630ed814ab480"
   }
 }
 ```
@@ -198,6 +199,25 @@ adb install -r hongguo-tv-v1.4.1-custom.apk
 > 更新说明：请保持安装包签名一致，否则应用内更新会因签名校验失败而拒绝覆盖安装。
 
 ## 版本亮点
+
+### v1.4.5-custom（versionCode 81）
+
+- 统一卡通红果图标定稿：图标内红果主体放大（720→800px / 1024 画布），徽章更饱满、桌面小尺寸识别度更高。
+- 桌面应用图标 = 软件内左侧栏 `brand_mark` 同款「卡通红果 + 白色播放键」，深墨黑影院圆底 + 珊瑚橙光环；TV 横版 Banner 同步。
+- 包名、签名、功能、登录、历史、收藏与设置全部保留。
+
+### v1.4.4-custom（versionCode 80）
+
+- 按用户要求把桌面图标从写实红果徽章换成与软件内一致的卡通红果播放键，内外视觉统一；Banner 同步换新。
+
+### v1.4.3-custom（versionCode 79）
+
+- 应用图标重做为「红果影院徽章」：暗底 + 3D 写实红果 + 发光白色播放键 + 胶片 + 珊瑚橙光环。
+- 补齐软件内左侧栏 `brand_mark.png`（旧像素苹果电视 → 透明底红果播放键）；新增 `BrandResourcesTest` 守护用例；深色影院 TV Banner。
+
+### v1.4.2-custom（versionCode 78）
+
+- 首次图标改版：珊瑚渐变圆底 + 白色线条小电视吉祥物 + 新 TV Banner（后续版本按用户反馈改为红果卡通红果风格）。
 
 ### v1.4.1-custom（versionCode 77）
 
@@ -242,7 +262,7 @@ adb install -r hongguo-tv-v1.4.1-custom.apk
 | 加密与协议 | Bouncy Castle（SM3）、原生签名实现（Argus / Ladon / Gorgon / Simon） |
 | 二维码 | ZXing Core |
 | 构建 | Gradle（Android Gradle Plugin、Kotlin Android） |
-| 测试 | JUnit 4；JVM 单元测试覆盖 app 与 core 模块（app 340 条、core 411 条基线） |
+| 测试 | JUnit 4；JVM 单元测试覆盖 app 与 core 模块（app 342 条、core 427 条） |
 
 工程核心模块：
 
